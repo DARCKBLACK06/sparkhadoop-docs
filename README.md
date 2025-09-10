@@ -1,9 +1,4 @@
----
-attachments: [Clipboard_2025-09-10-13-25-31.png, Clipboard_2025-09-10-13-26-40.png, Clipboard_2025-09-10-13-30-06.png, Clipboard_2025-09-10-13-35-13.png, Clipboard_2025-09-10-13-37-29.png, Clipboard_2025-09-10-13-42-28.png, Clipboard_2025-09-10-13-43-20.png]
-title: "\U0001F4D8 Manual de Instalación de Hadoop y Spark"
-created: '2025-09-10T18:16:57.889Z'
-modified: '2025-09-10T19:07:51.573Z'
----
+
 
 # 📘 Manual de Instalación de Hadoop y Spark
 
@@ -118,6 +113,7 @@ Dirígete a la carpeta de configuración de Hadoop:
     `core-site.xml`.
 
 ------------------------------------------------------------------------
+
 
 
 
