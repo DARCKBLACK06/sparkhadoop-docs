@@ -22,10 +22,14 @@ Al clonar el repositorio encontrarás:
 -   **MongoDB** → Base de datos NoSQL para integraciones con Big Data.
 
 Repositorio:
+solo el de drive funciona seguir las instrucciones para no tener errores
 
 ``` bash
 https://github.com/DARCKBLACK06/sparkhadoop-docs.git
 ```
+``````bash
+https://drive.google.com/file/d/19WUOG3fpmuWi7MMFq3OukjU2QR6g70YY/view
+``````
 
 ------------------------------------------------------------------------
 
@@ -113,6 +117,7 @@ Dirígete a la carpeta de configuración de Hadoop:
     `core-site.xml`.
 
 ------------------------------------------------------------------------
+
 
 
 
